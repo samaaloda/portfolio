@@ -17,7 +17,7 @@ const body = DM_Sans({
 export const metadata = {
   title: "Sama Al-Oda",
   description:
-    "Software & biomedical engineering student building ML systems across infrastructure, health, and on-device intelligence.",
+    "Software and Biomedical Engineering student at McMaster. Incoming Tesla intern.",
 };
 
 const themeScript = `
@@ -38,7 +38,7 @@ export default function RootLayout({ children }) {
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeScript }} />
       </head>
-      <body className="ambient-bg min-h-screen text-foreground antialiased">
+      <body className="min-h-screen bg-background text-foreground antialiased">
         <ThemeProvider>{children}</ThemeProvider>
       </body>
     </html>

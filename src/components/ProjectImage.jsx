@@ -12,7 +12,7 @@ export default function ProjectImage({ filename, alt }) {
   if (!src || hasError) {
     return (
       <div
-        className="flex aspect-video w-full items-center justify-center border-b border-border bg-surface-muted"
+        className="flex aspect-video w-full items-center justify-center border border-border bg-surface-muted"
         aria-hidden="true"
       >
         <ImageIcon className="h-6 w-6 text-muted" strokeWidth={1.5} />
@@ -21,7 +21,7 @@ export default function ProjectImage({ filename, alt }) {
   }
 
   return (
-    <div className="flex aspect-video w-full items-center justify-center overflow-hidden border-b border-border bg-surface-muted">
+    <div className="flex aspect-video w-full items-center justify-center overflow-hidden border border-border bg-surface-muted">
       <Image
         src={src}
         alt={alt}
